@@ -1,0 +1,27 @@
+/* Width and height of scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* Track (background) */
+::-webkit-scrollbar-track {
+  background: #1f1f1f; /* dark gray background */
+  border-radius: 10px;
+}
+
+/* Scrollbar thumb (the draggable handle) */
+::-webkit-scrollbar-thumb {
+  background: #555; /* lighter gray thumb */
+  border-radius: 10px;
+}
+
+/* On hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #888;
+}
+
+/* Optional: make scrollbar corners rounded */
+::-webkit-scrollbar-corner {
+  background: #1f1f1f;
+}
